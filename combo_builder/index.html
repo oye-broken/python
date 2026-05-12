@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combo builder</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    #header{
+        background-color: aqua;
+        width: 1530px;
+        height: 100px;
+        padding-top: 50px;
+
+    }
+    #pa{
+        margin: 20px 20px 20px 20px ;
+        padding-bottom: 40px;
+    }
+    #cart{
+        width: 390px;
+        height: 300px;
+        background-color: tomato;
+        border-radius: 20px;
+
+    }
+    main{
+        display: grid;
+        grid-template-columns: 9fr 3fr 1fr;
+    }
+    #cardmenu{
+        width: 340px;
+        height: 120px;
+        background-color: blue;
+        margin: 20px 20px 20px 20px ;
+    border-radius: 20px;
+
+
+    }
+
+    </style>
+</head>
+<body>
+ <header  id="header">
+        <h1 align="center"> Combo Builder</h1>
+        <p align="center" id="pa">
+        
+        Select a main, optional sides,and drink, use only form controls + js</p>
+   <header></header>
+   <main>
+
+   <div id="menu">
+   <blockquote>Menu:<select name="menu-bar" id="card,">
+    <option value="--chose menu---">chose menu </option>
+    <option value="burger">Pizza Slice------150$</option>
+    <option value="burger">burger-----120$</option>
+    <option value="burger">Biryani------150$</option>
+    
+   </select></blockquote> 
+   <blockquote> Sides: <input type="checkbox"> Fries-40$ <input type="checkbox"> salad--35$ <input type="checkbox">Nuggests--60$</blockquote>
+<blockquote>Drinks: <input type="radio" name="drink">
+    No Drinks
+    <input type="radio" name="drink"> cola --20$
+    <input type="radio"name="drink">juice--40$
+</blockquote>
+<blockquote>Quantity:<select name="menu-bar" id="card,">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+</select></blockquote>
+<blockquote>Coupon: <input type="text" placeholder="eg.LOVEU"> <button value="sumit">Apply Coupon</button></blockquote>
+<blockquote><button>Add to cart</button> <button>Reset form</button></blockquote>
+</div>
+<div id="cart">
+    <blockquote><h2 >Cart</h2></blockquote>
+    <blockquote><p>cart is empty</p>
+    <p></p></blockquote>
+    <div id="cardmenu">
+        <blockquote><h4>Burger</h4></blockquote>
+        
+    </div>
+
+</div>
+   </main>
+</body>
+</html>

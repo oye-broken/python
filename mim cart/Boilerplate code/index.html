@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Cart — Solution</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Mini Cart</h1>
+
+    <div class="products">
+      <div class="product">
+        <div class="p-name">Product A</div>
+        <div class="p-price">Price: <span class="price" data-price="500">500</span></div>
+        <label>Quantity
+          <input type="number" id="qtyA" min="0" step="1" value="0">
+        </label>
+      </div>
+
+      <div class="product">
+        <div class="p-name">Product B</div>
+        <div class="p-price">Price: <span class="price" data-price="300">300</span></div>
+        <label>Quantity
+          <input type="number" id="qtyB" min="0" step="1" value="0">
+        </label>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="updateBtn">Update Cart</button>
+      <button id="resetBtn" class="muted">Reset</button>
+    </div>
+
+    <div class="summary">
+      <div>Items: <strong id="itemsCount">0</strong></div>
+      <div>Subtotal: <strong id="subtotal">0.00</strong></div>
+      <div>Tax (5%): <strong id="tax">0.00</strong></div>
+      <div>Total: <strong id="grandTotal">0.00</strong></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

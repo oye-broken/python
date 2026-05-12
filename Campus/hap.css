@@ -1,0 +1,14 @@
+/* Minimal styles for the student app */
+body { font-family: Arial, sans-serif; margin: 16px; }
+header h1 { margin: 0 0 12px 0; }
+.controls { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.menuGrid { display:flex; flex-wrap:wrap; gap:12px; }
+.card { border:1px solid #ccc; padding:8px; width:180px; border-radius:6px; }
+.card .name { font-weight:600; }
+.card .meta { font-size:0.9em; color:#555; }
+.card .price { margin-top:6px; font-weight:700; }
+.tray { margin-top:12px; border-top:1px dashed #aaa; padding-top:12px; }
+#trayList { list-style:none; padding:0; margin:0 0 8px 0; }
+.tray-row { display:flex; gap:8px; align-items:center; justify-content:space-between; padding:6px 0; border-bottom:1px dashed #eee; }
+.tray-row .left { display:flex; gap:8px; align-items:center; }
+.tray-controls button { margin-left:4px; }

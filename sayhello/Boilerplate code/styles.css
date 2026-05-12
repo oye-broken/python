@@ -1,0 +1,8 @@
+/* Minimal styling for the exercise */
+*{box-sizing:border-box;font-family:Arial, Helvetica, sans-serif}
+body{display:flex;align-items:center;justify-content:center;height:100vh;margin:0;background:#f1f5f9}
+.card{background:white;padding:18px;border-radius:10px;box-shadow:0 8px 20px rgba(2,6,23,0.08);width:320px;text-align:center}
+h1{margin:0 0 12px;font-size:20px}
+input{width:100%;padding:8px;border-radius:6px;border:1px solid #dbe6f3;margin-top:6px}
+button{margin-top:10px;padding:8px 12px;border-radius:6px;border:0;background:#2563eb;color:white;cursor:pointer}
+.greeting{margin-top:14px;font-size:16px;color:#111}

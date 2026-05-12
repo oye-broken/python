@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <title>Campus Canteen (Simple)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="hap.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Canteen (Simple)</h1>
+  </header>
+
+  <section id="controls" class="controls">
+    <label>
+      Category:
+      <select id="categorySelect">
+        <option value="ALL">ALL</option>
+        <option value="Meals">Meals</option>
+        <option value="Snacks">Snacks</option>
+        <option value="Drinks">Drinks</option>
+      </select>
+    </label>
+
+    <label>
+      Sort:
+      <select id="sortSelect">
+        <option value="NONE">NONE</option>
+        <option value="PRICE_ASC">PRICE_ASC</option>
+        <option value="PRICE_DESC">PRICE_DESC</option>
+      </select>
+    </label>
+
+    <button onclick="applyFilters()">Apply</button>
+    <button onclick="resetFilters()">Reset</button>
+  </section>
+
+  <main>
+    <section id="menuSection">
+      <h2>Menu</h2>
+      <div id="menuGrid" class="menuGrid"></div>
+    </section>
+
+    <aside id="traySection" class="tray">
+      <h2>Tray</h2>
+      <ul id="trayList">Tray is empty</ul>
+      <div>Total: <span id="trayTotal">₹0</span></div>
+      <button onclick="clearTray()">Clear Tray</button>
+    </aside>
+  </main>
+
+  <script src="ap.js"></script>
+
+
+</body></html>

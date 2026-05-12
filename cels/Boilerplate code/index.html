@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Celsius to Fahrenheit</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    function resultt(event) {
+      event.preventDefault(); // Stop form from reloading
+
+      var c = document.getElementById("celsius").value;
+      var g = (c * 1.8) + 32;
+
+      document.getElementById("fahrenheit").innerHTML = g.toFixed(2) + " °F";
+    }
+  </script>
+</head>
+<body >
+  <div class="card">
+    <h1>Celsius → Fahrenheit</h1>
+
+    <form id="convertForm">
+      <label>
+        Celsius
+        <input id="celsius" type="number" step="any" placeholder="e.g. 25" required>
+      </label>
+
+      <button onclick="resultt()" type="submit">Convert</button>
+    </form>
+
+    <div class="result">Fahrenheit: <strong id="fahrenheit">—</strong></div>
+  </div>
+
+ 
+</body>
+</html>

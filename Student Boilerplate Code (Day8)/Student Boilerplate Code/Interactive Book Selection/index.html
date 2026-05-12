@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Day 4 Exercise</title>
+  <!-- 1) Boilerplate styles -->
+  <link rel="stylesheet" href="boilerplate.css">
+  <!-- 2) Student’s own styles (loaded after, so they can override or add new rules) -->
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+  <div id="exercise-container">
+    <h1>Book Selection</h1>
+
+    <ul id="book-list" tabindex="0">
+      <li data-id="1" data-tooltip="A thrilling mystery.">Book One</li>
+      <li data-id="2" data-tooltip="An epic fantasy tale.">Book Two</li>
+      <li data-id="3" data-tooltip="A sci-fi adventure.">Book Three</li>
+      <li data-id="4" data-tooltip="A historical drama.">Book Four</li>
+      <li data-id="5" data-tooltip="A heartwarming romance.">Book Five</li>
+    </ul>
+
+    <form id="order-form">
+      <h2>Your Details</h2>
+      <label for="username">Name:
+        <input type="text" id="username" required>
+      </label>
+      <br><br>
+      <label for="format">Format:
+        <select id="format" required>
+          <option value="">Select format</option>
+          <option value="paperback">Paperback</option>
+          <option value="ebook">E-book</option>
+        </select>
+      </label>
+      <br><br>
+      <button type="submit" id="submit-btn">Submit Order</button>
+    </form>
+
+    <div id="summary"></div>
+  </div>
+
+  <script>
+  // … your existing JS here …
+  </script>
+</body>
+</html>
